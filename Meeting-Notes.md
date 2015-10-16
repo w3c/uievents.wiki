@@ -1,5 +1,3 @@
-[https://www.w3.org/2008/webapps/wiki/DOM3Events <- back to DOM3 Events]
-
 = 2015 =
 
 * Minutes: [http://www.w3.org/2015/01/14-webapps-minutes.html 13-Jan-2015] (resolved to transfer beforeinput to new Editing spec (early draft) produced by the Editing Task Force.)
