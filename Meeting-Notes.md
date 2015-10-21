@@ -9,6 +9,7 @@
 * Minutes: [[08-Sep-2015]] GitHub refresher!
 * Minutes: [06-Oct-2015](http://www.w3.org/2015/10/07-webapps-minutes.html) moving bugs to GitHub issues.
 * Minutes: [[13-Oct-2015]]
+* Minutes: [20-Oct-2015](http://www.w3.org/2015/10/21-webapps-minutes.html)
 
 ## 2014 ##
 
