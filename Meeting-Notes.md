@@ -11,6 +11,7 @@
 * Minutes: [[13-Oct-2015]]
 * Minutes: [20-Oct-2015](http://www.w3.org/2015/10/21-webapps-minutes.html)
 * Minutes: [03-Nov-2015](http://www.w3.org/2015/11/04-webapps-minutes.html)
+* Minutes: [10-Nov-2015](http://www.w3.org/2015/11/11-webapps-minutes.html)
 
 ## 2014 ##
 
